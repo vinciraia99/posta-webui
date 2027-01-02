@@ -22,6 +22,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Development continues at [andrea1999-wq/posta-webui](https://github.com/andrea1999-wq/posta-webui).** I work on Posta there now: new versions, fixes and issues are in that repository. This one stays as it is, at version 1.28.0, and gets no more updates.
+
 Personal email for desktop and phone, in the browser or installed as an app. It works with any IMAP/SMTP mailbox: Gmail, Outlook,
 iCloud, Yahoo, your own domain. Your mail stays where it is; Posta reads it, sorts it and shows it.
 
@@ -427,6 +430,9 @@ Derived from [Ratatoskr](https://github.com/magnuspihl/Ratatoskr): the interface
 # Posta WebUI, in italiano
 
 [English](#posta-webui) · **Italiano**
+
+> [!IMPORTANT]
+> **Lo sviluppo continua su [andrea1999-wq/posta-webui](https://github.com/andrea1999-wq/posta-webui).** Ora lavoro a Posta lì: versioni nuove, correzioni e segnalazioni stanno in quella repo. Questa resta com'è, alla versione 1.28.0, e non riceve più aggiornamenti.
 
 **Tutte le tue caselle in una webmail veloce e privata, che gira sul tuo server.**
 
